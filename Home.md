@@ -14,6 +14,8 @@
   * `thesis.tex`：論文的主檔案。
   * 其它的 tex 檔、png 檔：作為範例使用。
   * `Makefile`：供 `gnu make` 使用，如果您不知道 `make` 是什麼，您可以不管它。
+  * `clean.bat`: Windows下清除暫存檔用，在windows桌面環境下對檔案雙擊右鍵即可執行，有時latex編譯錯誤刪除暫存檔可解決問題。
+  * `glossary.tex`: 中英文對照列表
 
 ## 撰寫您的論文
 
