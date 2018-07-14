@@ -1,3 +1,9 @@
+# Wiki 目錄
+
+1. [基本使用](https://github.com/HTLife/ccu-thesis/wiki/home)
+2. [中英文對照目錄](https://github.com/HTLife/ccu-thesis/wiki/%E4%B8%AD%E8%8B%B1%E6%96%87%E7%9B%AE%E9%8C%84)
+
+
 ## 必要軟體及工具
 
   * LaTeX 套件：請安裝包含 XeLaTeX 的套件，如 texlive、MikTeX 等。
