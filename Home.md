@@ -3,6 +3,7 @@
   * LaTeX 套件：請安裝包含 XeLaTeX 的套件，如 texlive、MikTeX 等。
   * 編輯器：由於我的樣版用 UTF-8 編碼，請使用支援 UTF-8 編碼的文字編輯器。
   * 本模版：請點選 `Code` 裡的 `releases`，從裡面下載最新的版本，或直接 clone/fork 這個 repository。
+  * 生成中英對照表(makeglossaries)用工具：安裝[Active perl](https://www.activestate.com/activeperl/downloads)
 
 ## 檔案介紹
 
